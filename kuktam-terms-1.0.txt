@@ -1,0 +1,133 @@
+Kuktám – Általános Szerződési Feltételek
+
+Verzió: 1.0
+
+1. A szolgáltató és a kapcsolat
+
+A Kuktám szolgáltatója Király Gábor egyéni vállalkozó.
+
+- Székhely és levelezési cím: 1173 Budapest, Kis utca 3., 7. emelet 68.
+- Nyilvántartási szám: 62959085.
+- Adószám: 92475939-1-42.
+- Ügyfélszolgálat és adatvédelmi kapcsolat: kuktam.support@gmail.com.
+- Szolgáltatói telefonszám: +36 20 327 1660.
+
+Az ügyeket Király Gábor személyesen kezeli. A Kuktám magyar nyelvű Android-alkalmazás, amely saját receptek kezelését, tervezést és bevásárlást segít. Célközönsége a 18 éven felüliek; felső életkori korlát nincs meghatározva. Ez önmagában nem jelent automatikus életkor-ellenőrzést.
+
+2. A szolgáltatás használata
+
+A felhőben tárolt saját adatokhoz, megosztáshoz és vásárlások elszámolásához bejelentkezett fiók szükséges. Egyes műveletek internetkapcsolatot igényelnek. A támogatott készüléket és Android-verziót az alkalmazás aktuális Play-adatlapján kell ellenőrizni. Saját internet- vagy mobiladat-díjad felmerülhet.
+
+A bejelentkezési adataidat tartsd biztonságban. Ne próbálj más fiókhoz hozzáférni, vásárlási vagy kuponkorlátot megkerülni, illetve a szolgáltatást szándékosan akadályozni. A szerver jogosultsági és visszaélésvédelmi ellenőrzéseket végezhet. Ha ezek tévesen akadályoznak, kérj segítséget az ügyfélszolgálattól.
+
+Az alkalmazás használata vagy e dokumentum elolvasása nem általános adatkezelési hozzájárulás. A személyes adatok kezelését a külön adatvédelmi tájékoztató ismerteti.
+
+A fizetős vásárlás külön, a Google Play vásárlási felületén jóváhagyott művelet. Kép kiválasztása, ajándékkód előnézete vagy a Pro-oldal megnyitása önmagában nem vásárlás.
+
+3. Ingyenes lehetőségek és Pro
+
+Az ingyenes funkciók közé tartozik a saját recepttár és bevásárlólista kezelése, a kézi receptbevitel, a szöveges receptimport, a keresés, a felhőszinkron, valamint a meglévő receptmegosztás és export. A Kuktám nem sorolja az ingyenes exportot vagy megosztást Pro-előnyként.
+
+A Kuktám Pro egyszeri vásárlás, nem előfizetés. A jelenlegi Pro-funkciók:
+
+- családi csoport létrehozása közös bevásárlólistához;
+- a recept hozzávalómennyiségeinek arányos átszámítása;
+- a saját receptek közötti „Mit főzzek?” keresés kiválasztott alapanyagok alapján.
+
+A lifetime Pro egyszeri vásárlással, előfizetés és rendszeres díj nélkül használható a Kuktám szolgáltatásának fennállásáig. Ez nem örök szolgáltatásüzemeltetési garancia. A már megvásárolt Pro-funkciók további használatát később sem kötjük új előfizetéshez. Az AI-képimport külön kreditet használ. A szolgáltatás módosításának vagy megszüntetésének feltételei nem korlátozhatják a kötelező fogyasztói jogokat.
+
+A Pro-vásárlás nem tartalmaz automatikusan 5 ajándék AI-kreditet. A Pro + 5 AI-kreditet tartalmazó ajándékkupon ettől külön juttatás.
+
+Az Átszámításnál megadott mennyiség vagy szorzó a többi hozzávaló mennyiségét arányosan módosítja az átszámított eredményben; az eredeti recept megmarad. A „Mit főzzek?” a saját gyűjteményben keres, nem készít garantáltan teljes étrendet vagy allergénellenőrzést.
+
+4. Családi csoport
+
+Család létrehozásához Pro szükséges. Meghívott tagként ingyenesen csatlakozhatsz. A közös bevásárlólistán a jogosult tagok láthatják egymás módosításait, a tételeket és a tagok azonosítására szolgáló adatokat. Ez nem teszi automatikusan közössé a saját recepttáradat.
+
+Csatlakozáskor olvasd el a saját listád hozzáadására vagy eldobására vonatkozó választást. Az eldobás külön megerősítést igényel. Kilépéskor a többiek közös listája nem törlődik. Tulajdonosi megszüntetés vagy fióktörlés külön rendezési folyamatot indít; ez nem feltétlenül azonnali, és nem készít automatikusan minden tagnak külön listamásolatot. A meghívó lejárhat vagy visszavonható; csak azzal oszd meg, akit be szeretnél engedni.
+
+5. Receptbevitel, megosztás és export
+
+A szövegimport és a kézi bevitel után a receptet ellenőrizheted és szerkesztheted. A receptet a külön Mentés művelet hozza létre. Importált mennyiséget, egységet és lépéssorrendet használat előtt nézz át.
+
+A „Megosztás Kuktámmal”, az Android-megosztás és az export receptmásolatot adhat át. A másik fél által elmentett recept vagy saját exportfájl önálló példány. A saját recepted későbbi módosítása vagy fiókod törlése ezeket nem hívja vissza.
+
+Csak olyan képet és szöveget importálj vagy ossz meg, amelynek felhasználására jogosult vagy. Mások szerzői és személyiségi jogait tartsd tiszteletben. A feldolgozás és megosztás nem ad automatikusan jogot más szerző fotójának vagy szövegének további közzétételére. A szolgáltatás használata nem ruházza át a receptjeidhez fűződő jogaidat a Kuktámra.
+
+6. AI-képimport és kreditek
+
+Egy importban 1–5 képet dolgoztathatsz fel; egy kép egy kredit. A képszám és az ár az indítás előtt látható. A kiválasztás után külön kell jóváhagynod az importot. A képeket Google-tárolás mellett az Anthropic szolgáltatása dolgozza fel, szerkeszthető piszkozatként. Az adatkezelési részletek a külön tájékoztatóban szerepelnek.
+
+A rendszer először lefoglalja a szükséges kreditet: ez más importhoz átmenetileg nem használható fel. A végleges levonás akkor történik, amikor az ellenőrzött, szerkeszthető piszkozat elkészül és visszanyithatóvá válik. Nem a kész recept későbbi Mentés gombja a kreditelszámolás időpontja. Ugyanannak a műveletnek az ismétlése nem új import és nem új levonás.
+
+Több kép egy közös receptimportot alkot. A feldolgozás csak az összes kiválasztott kép ellenőrzött feltöltése után indul. A foglalás a teljes képszámra szól, és az eredmény elszámolása is egyben történik: például négy kép elfogadott piszkozata négy kreditet használ. Nincs automatikus, képenkénti részelszámolás a felismerés részletessége alapján. A hiányos feltöltés önmagában még nem elkészült eredmény.
+
+A gépi felismerés tévedhet, kihagyhat adatot vagy bizonytalanságot jelezhet. A tartalmilag hiányos, de érvényes és szerkeszthető piszkozat eltér a technikailag csonkolt vagy nem feldolgozható választól: utóbbi nem minősül sikeres eredménynek. A tartalmi hiányok és figyelmeztetések ellenőrzésre kerülnek eléd, nem javítjuk őket találgatással. A szerkeszthető, figyelmeztetést tartalmazó piszkozat is elszámolható eredmény; ez nem jelenti azt, hogy a rendszer minden mennyiség tartalmi helyességét igazolta. Ellenőrizd a hozzávalókat, mértékegységeket és az elkészítést az eredeti képpel. A kézi ellenőrzés szükségessége nem zárja ki a hibás szolgáltatás miatti fogyasztói igényedet.
+
+A piszkozat az elkészüléstől legfeljebb 10 percig nyitható vissza. A megnyitás nem indítja újra ezt az időt. A külön Mentéssel létrehozott recept a saját recepttáradba kerül. Sikertelen mentésnél a piszkozat az eredeti lejáratig marad elérhető. Az elkészült piszkozat eldobása önmagában nem technikai feldolgozási hiba. Megerősített eldobás vagy lejárat nem írja automatikusan vissza a már felhasznált kreditet; új feldolgozás új kreditet igényel. Vitás vagy hibás teljesítés esetén az ügyfélszolgálati és fogyasztói jogok változatlanul megilletnek.
+
+Végleges feldolgozási hibánál vagy nem szerkeszthető eredménynél a teljes import foglalása egyszer felszabadul, végleges kreditköltés nélkül. Aktív fióknál a fel nem használt, nem visszavont forrásból származó rész újra elkölthető; a közben visszavont vásárlás kreditje nem válik újra felhasználhatóvá. A már felszabadított foglalást egy későn érkező eredmény nem terhelheti meg. Elveszett válasz esetén a meglévő művelet állapotából folytatódik a folyamat. Ha a modellkérés már elindulhatott, de az eredmény ismeretlen, a rendszer nem küldi újra automatikusan. Az eredményre rendelkezésre álló 15 perces határ után a háttér-helyreállítás lezárhatja a sikertelen műveletet és felszabadítja a foglalást. Az ötperces ütemezés vagy hiba miatt a rendezés később fejeződhet be; ez nem pontosan 15 perces pénzügyi garancia. Elhúzódó állapotnál írj az ügyfélszolgálatnak.
+
+Az app háttérbe tétele önmagában nem eldobás. Az eredeti telefonos képedet a Kuktám ideiglenes másolatának takarítása nem törli.
+
+7. Kreditvásárlás és visszaállítás
+
+Az aktív fiókban a krediteknek nincs időbeli lejáratuk. Ez különbözik az importfoglalás feldolgozási határidejétől, a piszkozat rövid visszanyithatóságától és az ajándékkód beváltási határidejétől. A vásárlás hiteles visszavonása külön elszámolási esemény, nem időbeli lejárat.
+
+A támogatott csomagméretek 1, 5 és 10 kredit. A ténylegesen elérhető csomagot és a helyi pénznemben megadott árat a Google Play adja vissza; vásárlás előtt a Play felületén megjelenő végösszeget ellenőrizd. Ha egy termék nem elérhető, az árát nem helyettesítjük találgatott összeggel.
+
+Függő vagy elutasított vásárlásra még nem jár kredit. A Kuktám csak szerveroldali ellenőrzés után ír jóvá. Ismételt vásárlási értesítés vagy válaszvesztés nem adhat újabb jóváírást ugyanarra a vásárlásra. A vásárlás technikai lezárása háttérben folytatódhat; az app bezárása miatt nem kell újra megvásárolnod ugyanazt.
+
+Újratelepítéskor a megfelelő Kuktám- és Play-fiók használata fontos. A Pro-vásárlás visszaállítása vásárlásellenőrzéssel történik. A kreditegyenleget a szerver tartja nyilván: a már elköltött kredit visszaállításkor nem jár újra. Az ellenőrzés nem engedi más fiók vásárlásának szabad beváltását. Fióktörlés után a korábbi kuponajándék nem jár automatikusan újra. A saját döntésből kért fióktörlés kreditkövetkezményeit a 10. pont ismerteti. Ez nem változtat az aktív fiók kreditjeinek időbeli lejáratmentességén.
+
+8. Ajándékkódok
+
+A Kuktám saját ajándékkódjait a Beállítások → Ajándékkód beváltása menüpont fogadja. Az Ellenőrzés megmutatja az ajándékot; külön Beváltom jóváhagyás szükséges. Az előnézet nem foglalja le a kampányhelyet.
+
+A Pro-kupon végleges lifetime Prót és egyszeri 5 AI-kreditet ad; már Pro felhasználó is beválthatja a kód feltételei szerint. A csak kreditet adó kupon mennyiségét az előnézet mutatja. Egyedi egyszer használható kódnál az első sikeres beváltó kapja a juttatást. Kampánykódhoz összesített és fiókonkénti korlát, továbbá lejárat tartozhat. A kód beválthatósági határideje nem a megszerzett lifetime Pro lejárata; a Pro a 3. pont szerinti szolgáltatásfennállásig használható.
+
+Ugyanaz a sikeres beváltás ismétléskor nem ad újabb ajándékot. A már felhasznált kód vagy kampányhely fióktörlés után sem válik szabaddá. Két külön hibás kódpróbálkozás gördülő 24 órában ideiglenes tiltást okoz; az app jelzi az újrapróbálás idejét. Sikeres kód és ugyanazon kérés hálózati ismétlése nem új hiba. A saját sikeres beváltás bizonylata tiltás alatt is visszaadható.
+
+A Google Play-promókódok nem azonosak a Kuktám saját ajándékkódjaival.
+
+9. Hibás teljesítés, elállás és visszatérítés
+
+A kötelező fogyasztói jogokat e feltételek nem zárják ki. Hibás, nem elérhető vagy az ígért működéstől eltérő fizetős szolgáltatásnál kérj segítséget. Az alkalmazandó feltételek szerint kijavítás, arányos díjcsökkentés vagy a szerződés megszüntetése és visszatérítés is szóba jöhet. Nem tekintünk minden panaszt automatikusan felhasználói hibának vagy az AI természetes pontatlanságának.
+
+Távollévők között kötött fogyasztói szerződésnél főszabályként 14 napos elállási/felmondási jog jár. Digitális tartalomnál és digitális szolgáltatásnál eltérhetnek az azonnali teljesítés és e jog elvesztésének feltételei. Nem állítjuk, hogy a vásárlás, az app használata vagy a kredit elköltése önmagában minden esetben megszünteti ezt a jogot. A vásárlás technikai termékjelölése önmagában nem alapoz meg elállási kivételt.
+
+Elállási vagy felmondási szándékodat egyértelmű nyilatkozattal jelezheted a supportcímen vagy a levelezési címünkön; nem kötelező meghatározott szófordulatot használnod. Add meg a vásárlás azonosításához szükséges adatot, például a terméket, vásárlási időt és rendelési azonosítót, de vásárlási tokent ne küldj. A jogszabály szerinti visszatérítési határidőt és a megfelelő visszatérítési módot alkalmazzuk. A technikai kreditkönyvelés nem helyettesíti a kérelem elbírálását.
+
+Play-vásárlásnál a Google Play visszatérítési útján (https://support.google.com/googleplay/answer/15575720?hl=en) vagy közvetlenül a Kuktám ügyfélszolgálatán kérhetsz segítséget. A Google saját EGT-s szabályai külön kezelik a digitális tartalmat és szolgáltatást; nem ígérünk minden kérelemre automatikus Play-visszatérítést, és nem zárjuk ki a szolgáltatóval szembeni törvényes igényeidet.
+
+Hiteles teljes kreditcsomag-visszavonáskor a rendszer csak az érintett csomag még szabad kreditjeit vonja vissza. Más vásárlás vagy külön ajándék egyenlegét nem csökkenti, az elköltött kreditből nem képez tartozást. A már lefoglalt import befejeződhet; ha annak foglalása felszabadul, a visszavont csomagból származó rész már nem lesz újra elkölthető. Ez technikai elszámolás, nem a pénzvisszatérítési jog összegének általános korlátja.
+
+Az app nem indít automatikus részleges pénzvisszatérítést a fel nem használt kreditekre. Ilyen igényt egyedileg kell egyeztetni. Ez nem általánosan járó visszavásárlási program. Nulla szabad kredit sem zárja ki önmagában a jogszabály szerinti igényt.
+
+10. Fióktörlés és a tartalmaid
+
+A fióktörlés az app Beállítások → Fiók törlése útján vagy a supportcímen kezdeményezhető. Külső útmutató: https://bronxii.github.io/kuktam-account-deletion/. App nélküli kérelemnél arányos tulajdonellenőrzés szükséges. Jelszót vagy bejelentkezési tokent ne küldj.
+
+Saját döntésből kért fióktörlés után a megmaradt kreditek a törölt fiókban többé nem használhatók fel. A fióktörlés önmagában nem indít automatikus pénzvisszatérítést vagy másik fiókra történő átvitelt. Nem szükséges minden törlés előtt ügyfélszolgálati egyeztetés vagy külön elszámolási eljárás. Ez nem érinti a jogszabály vagy a Google Play feltételei alapján fennálló visszatérítési és egyéb fogyasztói jogaidat.
+
+A törlés a saját tartalmakat és a hozzáférést rendezi, a függő import-, Family- és elszámolási feladatokkal együtt. Az indítás nem feltétlenül azonnali befejezés. A fióktörlés nem automatikus pénzvisszatérítés, és nem törli a Google-fiókot. Ha vásárlással kapcsolatos igényed van, azt külön is jelezd.
+
+Megmaradhatnak a dupla jóváírást, beváltást és késői hibás feldolgozást akadályozó technikai nyomok. E bizonylatok megőrzése különbözik a felhasználható kreditek megszűnésétől: nem jelent tovább elkölthető egyenleget, és nem zárja ki a fogyasztói igényt. Mások mentett receptmásolatai és saját exportjaid nem hívhatók vissza. A részleteket, megőrzési korlátokat és felhasználói jogokat az adatvédelmi tájékoztató és a törlési oldal ismerteti.
+
+11. Panasz és jogorvoslat
+
+Írhatsz a kuktam.support@gmail.com címre vagy a szolgáltató székhelyére. Röviden írd le a hibát, a vásárlás/művelet idejét és – ha szükséges – a rendelés azonosítóját. Ne küldj jelszót, vásárlási tokent vagy szükségtelen személyes tartalmat.
+
+Az írásbeli fogyasztói panaszra főszabály szerint 30 napon belül indokolt, érdemi írásbeli választ kell adni. Elutasításkor tájékoztatást kell adni az illetékes hatóságról vagy békéltető testületről és az alkalmazandó jogorvoslati útról. Az írásbeli panaszt vagy a szóbeli panasz jegyzőkönyvét és az érdemi válasz másolatát három évig kell megőrizni; a 90 napos általános supporttörlés ezekre nem alkalmazható. Segítségkérés például egy gomb helyének megkérdezése; panasz például a hibás elszámolás vagy a nem megfelelő szolgáltatás kifogásolása. A megkeresés tartalma számít, nem az, hogy szerepel-e benne a „panasz” szó. A részletes adatkezelést a külön tájékoztató ismerteti.
+
+Fogyasztói jogvita rendezésére békéltető testülethez és bírósághoz fordulhatsz. A békéltetés előtt közvetlenül meg kell kísérelni a vitát a vállalkozással rendezni. A szolgáltató székhelye szerinti testület: Budapesti Békéltető Testület, 1016 Budapest, Krisztina krt. 99. I. em. 111.; levelezés: 1253 Budapest, Pf. 10.; e-mail: bekelteto.testulet@bkik.hu; telefon: +36 1 488 2131; https://bekeltet.bkik.hu/elerhetosegek. A konkrét illetékesség és választási lehetőség a fogyasztó helyzetétől is függ. A vállalkozásnak a békéltető eljárásban jogszabály szerinti együttműködési kötelezettsége van. Ez nem állítás általános alávetési nyilatkozatról.
+
+A kötelező fogyasztói és adatvédelmi jogok, valamint a jogszabály szerint ki nem zárható felelősség e feltételektől függetlenül fennmaradnak. Nem alkalmazunk általános „minden felelősség kizárva” vagy „nincs visszatérítés” kikötést.
+
+12. Frissítések és a feltételek változása
+
+A szolgáltatás működését és biztonságát érintő frissítések szükségesek lehetnek. Az alkalmazandó fogyasztói szabályok szerinti frissítési és tájékoztatási kötelezettséget ezek a feltételek nem korlátozzák. Nem ad korlátlan jogot a már megszerzett fizetős jogosultságok utólagos elvonására vagy a szerződés önkényes módosítására. A jogszabályban előírt tájékoztatást és fogyasztói jogokat ez nem mellőzi. A már megvásárolt Pro-funkciók további használata nem tehető új előfizetéstől függővé.
+
+Tervezett szolgáltatásmegszüntetés előtt legalább 30 nappal megőrizhető e-mailes értesítést küldünk. Az értesítés ismerteti a receptek exportálásának lehetőségét és a fennmaradó fizetős jogosultságok rendezését; a megszüntetés előtt receptexportálási lehetőséget biztosítunk. Ez önként vállalt határidő, nem általános jogszabályi minimum. A rendkívüli biztonsági vagy jogi helyzeteket külön kell kezelni; ez nem ad általános felmentést a vállalás alól, és nem korlátozza a kötelező fogyasztói jogokat.
+
+A 30 napos vállalás a tervezett megszüntetésre vonatkozik; nem állapít meg minden szolgáltatásmódosításra egységes értesítési időt.

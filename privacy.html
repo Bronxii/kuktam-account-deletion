@@ -1,161 +1,132 @@
-<!DOCTYPE html>
-<html lang="hu">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Kuktám – Adatvédelmi tájékoztató</title>
-  <style>
-    body {
-      font-family: Arial, sans-serif;
-      max-width: 820px;
-      margin: 40px auto;
-      padding: 0 20px;
-      line-height: 1.6;
-      color: #222;
-    }
+<!doctype html>
+<html lang="hu"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Kuktám – Adatvédelmi tájékoztató</title><style>body{background:#fffaf0;color:#25382b;font:18px/1.6 system-ui,sans-serif;max-width:900px;margin:2rem auto;padding:0 1rem}a{color:#24643d}nav{display:flex;flex-wrap:wrap;gap:1rem}.document{white-space:pre-wrap;overflow-wrap:anywhere}button,a{min-height:44px}</style></head><body><nav aria-label="Jogi oldalak"><a href="privacy.html">Adatvédelem</a><a href="terms.html">ÁSZF</a><a href="index.html">Fióktörlés</a></nav><main class="document">Kuktám – Adatvédelmi tájékoztató
 
-    h1, h2 {
-      color: #2f5d50;
-    }
+1. Az alkalmazás célja és az adatkezelő
 
-    .box {
-      background: #f5f7f6;
-      border-left: 4px solid #2f5d50;
-      padding: 16px;
-      margin: 20px 0;
-    }
+A Kuktám személyes digitális receptkönyv és bevásárlólista-alkalmazás. Receptek létrehozását, importját, szerkesztését, tárolását, keresését, megosztását és a kapcsolódó bevásárlás kezelését segíti. Felnőtteknek, 18 éven felülieknek készül; ez nem jelent automatikus életkor-ellenőrzést.
 
-    footer {
-      margin-top: 40px;
-      font-size: 0.9em;
-      color: #666;
-    }
-  </style>
-</head>
+Az adatkezelő Király Gábor egyéni vállalkozó.
 
-<body>
+- Székhely: 1173 Budapest, Kis utca 3., 7. emelet 68.
+- Nyilvántartási szám: 62959085.
+- Adószám: 92475939-1-42.
+- Kapcsolat: kuktam.support@gmail.com (mailto:kuktam.support@gmail.com).
 
-  <h1>Kuktám – Adatvédelmi tájékoztató</h1>
+Az adatvédelmi és supportügyeket Király Gábor személyesen kezeli. Az adatokat nem értékesíti, nem használja reklámcélú profilalkotásra, és nem adja át marketingcélból. Az alkalmazás használata vagy e tájékoztató elolvasása önmagában nem általános adatkezelési hozzájárulás.
 
-  <p>
-    Jelen adatvédelmi tájékoztató a Kuktám mobilalkalmazás használata során
-    kezelt személyes adatokkal kapcsolatos legfontosabb információkat tartalmazza.
-  </p>
+2. Milyen adatokat kezelünk?
 
-  <h2>1. Az alkalmazás célja</h2>
+- E-mail-cím, bejelentkezési mód, Firebase-fiókazonosító és a régi, illetve új fiókállapotot elkülönítő technikai jelzés. A jelszavas hitelesítést a Firebase kezeli; nincs külön Kuktám-jelszóadatbázis.
+- Saját receptcím, hozzávalók, mennyiségek, egységek, elkészítés és módosítási idő; bevásárlótételek, kipipálás és módosítási bizonylatok.
+- Családi tagság, szerep, tagok azonosítására megjelenített adatok, meghívó és csatlakozási állapot.
+- AI-importhoz kiválasztott képek, sorrendjük és lenyomatuk, felismert szöveg, piszkozat és figyelmeztetések.
+- Play-termék és vásárlási azonosító, vásárlási token vagy annak lenyomata, fiókkötés, Pro-jogosultság, kreditjóváírás, foglalás, költés, visszavonás és szükséges egyeztetési adatok. Bankkártyaszámot a Kuktám nem kezel.
+- Kuponlenyomat, ajándék, keret és beváltási bizonylat; privát kuponátadáskor kód és címzetti megjegyzés. A szerver kuponnyilvántartásába a kód lenyomata kerül.
+- Hibás kódpróbák, kérésazonosítók, időpontok, app- és eszközhitelességi adatok; működési és biztonsági naplók.
+- Ügyfélszolgálati és adatvédelmi megkeresés, szükséges kapcsolati adatok, ügyazonosító, ellenőrzés eredménye, panasz és válasz, valamint indokolt incidensbizonyíték.
 
-  <p>
-    A Kuktám egy személyes digitális receptkönyv és bevásárlólista alkalmazás,
-    amely lehetővé teszi receptek létrehozását, szerkesztését, tárolását,
-    keresését és a kapcsolódó bevásárlólista kezelését.
-  </p>
+A hash vagy más technikai azonosító kapcsolható maradhat egy fiókhoz; nem tekintjük automatikusan anonimnak. Receptbe, képre vagy levélbe ne tegyél szükségtelen személyes vagy érzékeny adatot. A képen látható személyes adatot a rendszer nem távolítja el automatikusan.
 
-  <h2>2. Milyen adatokat kezel az alkalmazás?</h2>
+3. Az adatkezelés célja és jogalapja
 
-  <p>A Kuktám a következő adatokat kezelheti:</p>
+Cél — Jogalap
+Bejelentkezés, saját recepttár/lista és szinkron, az általad kért import, export, megosztás és Family-funkció — A kért szolgáltatás teljesítése – GDPR 6. cikk (1) b).
+Vásárlás ellenőrzése, Pro biztosítása, kreditelszámolás, ajándékkód beváltása és szolgáltatáshoz kapcsolódó segítség — Szerződés teljesítése – GDPR 6. cikk (1) b).
+Fiókvédelem, kódpróbálgatás korlátozása, dupla jóváírás és késői hibás feldolgozás megakadályozása — A biztonságos szolgáltatás és helyes elszámolás fenntartásához fűződő jogos érdek – GDPR 6. cikk (1) f).
+Adatvédelmi kérelmek kezelése; fogyasztói panasz kivizsgálása, megválaszolása és kötelező megőrzése — Jogi kötelezettség – GDPR 6. cikk (1) c), a GDPR 12–22. cikke és a fogyasztóvédelmi törvény 17/A. §-a szerint.
+Lezárt ügy szükséges igazolása, konkrét incidens kivizsgálása, jogi igény előterjesztése vagy védelme — Az igazolható ügyintézéshez és jogérvényesítéshez fűződő jogos érdek; konkrét jogi megőrzési kötelezettség esetén annak teljesítése.
 
-  <ul>
-    <li>e-mail-cím;</li>
-    <li>Firebase Authentication által kezelt felhasználói azonosító;</li>
-    <li>Google-fiókkal történő bejelentkezéshez szükséges azonosítási adatok;</li>
-    <li>a felhasználó által létrehozott receptek;</li>
-    <li>a felhasználó által létrehozott bevásárlólista-adatok;</li>
-    <li>a fiók működéséhez szükséges technikai azonosítók.</li>
-  </ul>
+A jogos érdek nem jelent korlátlan adatgyűjtést vagy megőrzést. Csak az adott célhoz szükséges adat kezelhető, és e kezelés ellen tiltakozhatsz. A fiókos szolgáltatás a szükséges azonosítás és tárolás nélkül nem biztosítható. AI-import, megosztás, családi csoport és vásárlás külön választható.
 
-  <h2>3. Az adatkezelés célja</h2>
+4. Szolgáltatók és AI-feldolgozás
 
-  <p>Az adatok kezelése kizárólag az alkalmazás működéséhez szükséges, így különösen:</p>
+A Google/Firebase biztosítja a hitelesítést, Firestore-adatbázist, képtárolást, szerveres feldolgozást, eseményeket, ütemezést és naplózást. Google Sign-In választható belépési mód. A Google Play kezeli a vásárlási felületet, és adatot ad a vásárlás szerveres ellenőrzéséhez. Az ügyfélszolgálati postafiókot Gmailben használjuk. A kérelmek minimális nyilvántartása hozzáféréskorlátozott helyi ügytárban van.
 
-  <ul>
-    <li>felhasználói fiók létrehozása és hitelesítése;</li>
-    <li>bejelentkezés biztosítása;</li>
-    <li>receptek tárolása és szinkronizálása;</li>
-    <li>bevásárlólista tárolása és szinkronizálása;</li>
-    <li>a felhasználó saját adatainak több eszköz közötti elérhetővé tétele;</li>
-    <li>fiók- és adatbiztonság biztosítása.</li>
-  </ul>
+Az AI-képimport során 1–5, általad kiválasztott és sorrendezett, előkészített JPEG-kép kerül Google-tárolás után az Anthropic API-jához. A kérés képeket, sorrendet és feldolgozási utasítást tartalmaz. Külön nem csatolunk hozzá Kuktám-fiókazonosítót, e-mail-címet vagy Play-vásárlási tokent. A kép újrakódolása eltávolítja a beágyazott metaadatokat, de a látható tartalmat nem anonimizálja. A szolgáltató hálózati és API-metaadatokat is kezelhet. Az ingyenes szövegimport ezen az úton nem küld receptet az Anthropicnak.
 
-  <h2>4. Használt szolgáltatók</h2>
+Az Anthropic kereskedelmi API-adatokat alapértelmezésben nem használ modelltréningre. Külön engedélyezett adatmegosztás vagy kifejezett visszajelzés eltérhet; a Kuktám képfeldolgozója nem küld ilyen visszajelzést. A használt hozzáférés alapmegőrzése 30 nap, a feldolgozás globális útválasztású, a munkaterület az Egyesült Államokhoz tartozik. Jogi és biztonsági kivételek miatt hosszabb szolgáltatói megőrzés lehetséges: szabálysértésként jelölt tartalomnál akár 2 év, biztonsági pontszámnál 7 év; a szolgáltatónak külön beküldött visszajelzésnél 5 év is lehet. Ezek nem minden receptimport alapidejei. API-adatfelhasználás (https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training), API-megőrzés (https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data).
 
-  <p>
-    A Kuktám az alábbi Google Firebase szolgáltatásokat használja:
-  </p>
+A Google Cloud EMEA Limited és az Anthropic Ireland, Limited szerződéses adatfeldolgozási kerete mellett egyes szolgáltatók saját szolgáltatási, vásárlási vagy biztonsági adataiknál önálló adatkezelőként is eljárnak. A Play, a Google Sign-In, a Gmail és a webes tárhely adatkezelése nem azonos a receptadatbáziséval. A kapcsolódó weboldalak Firebase Hostingon és GitHub Pagesen érhetők el; látogatáskor a tárhelyszolgáltató technikai hozzáférési adatokat kezelhet.
 
-  <ul>
-    <li>Firebase Authentication – felhasználói hitelesítés;</li>
-    <li>Cloud Firestore – receptek, bevásárlólisták és kapcsolódó adatok tárolása;</li>
-    <li>Google Sign-In – opcionális Google-fiókos bejelentkezés.</li>
-  </ul>
+A receptadatbázis európai tárolási helye és a belgiumi importbucket nem jelent kizárólagos EU-adatkezelést. A szolgáltatók az EGT-n kívül is feldolgozhatnak adatot. A Google Cloud és az Anthropic adatfeldolgozási feltételei az alkalmazandó továbbításokhoz uniós általános szerződési feltételeket is tartalmaznak; a Google megfelelő USA-továbbításainál a Data Privacy Framework is szerepet kaphat. A vonatkozó garanciákról és másolatuk elérhetőségéről a kapcsolati címen kérhetsz tájékoztatást. Google Cloud DPA (https://cloud.google.com/terms/data-processing-addendum), Anthropic DPA (https://www.anthropic.com/legal/data-processing-addendum), Google adatvédelem (https://policies.google.com/privacy?hl=hu), GitHub adatvédelem (https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 
-  <p>
-    Az adatok kezelése ezen szolgáltatások technikai működésének megfelelően történik.
-  </p>
+5. Adatok megosztása és hozzáférés
 
-  <h2>5. Adatok megosztása</h2>
+A család jogosult tagjai a közös bevásárlólistát és a tagok azonosítására szolgáló adatokat láthatják; a saját receptkönyved ettől nem válik közössé. A meghívókód birtokosa az előnézetben korlátozott, a meghívó tulajdonosának azonosítását segítő adatot kaphat. A kódot csak a meghívni kívánt személlyel oszd meg.
 
-  <p>
-    A Kuktám nem értékesíti a felhasználók személyes adatait.
-    Az adatok kizárólag az alkalmazás működéséhez szükséges szolgáltatók részére
-    továbbíthatók, például a Google Firebase szolgáltatásaihoz.
-  </p>
+Tag kilépése vagy törlése nem törli a többiek közös listáját és automatikusan a korábban hozzáadott tételeit sem. A tulajdonos törlésekor a rendszer a család rendezését is végigviszi; nem készül minden tagnak automatikusan listamásolat.
 
-  <h2>6. Adattárolás</h2>
+A Kuktám–Kuktám megosztás, Android-megosztás és export önálló receptmásolatot adhat át. A mások által elmentett példányt, elküldött üzenetet és saját exportfájlt a forrásfiók törlése nem hívja vissza. Ez nem zárja ki az érintetti jogok egyedi érvényesítését.
 
-  <p>
-    A felhasználói adatok felhőben, a Google Firebase infrastruktúráján kerülnek tárolásra.
-    Az alkalmazás a felhasználói fiókhoz tartozó adatokat a fiók fennállásáig,
-    illetve a törlési kérelem teljesítéséig kezeli, kivéve ha jogszabály eltérő
-    megőrzési kötelezettséget ír elő.
-  </p>
+A szerver jogosultságellenőrzéssel védi az adatokat. Az importképek közvetlen klienselérése tiltott, azokat a szerver fogadja és kezeli. Jogosult üzemeltetői hozzáférés ettől még létezik. Hatósági megkeresés esetén adatot csak a jogszerűen szükséges körben adunk át.
 
-  <h2>7. Fiók és adatok törlése</h2>
+6. Tárolás, megőrzés és adatbiztonság
 
-  <p>
-    A felhasználó a Kuktám alkalmazáson belül törölheti a fiókját.
-  </p>
+Adatkör — Megőrzés és törlés
+Fiók, saját receptek és privát lista — A szolgáltatás használata alatt, majd az egyedi törlés vagy összehangolt fióktörlés teljesítéséig. A kapcsolódó technikai nyomok külön kezelendők.
+Bevásárlási művelet — A végleges művelet tartalmi kérése törlődik. A bizonylat egy 30 napos műveleti időszak lejáratához és további legfeljebb 7 nap technikai időhöz kötődhet.
+Családi meghívó — Legfeljebb 7 napig beváltható, visszavonható és egyszer használható. Ez nem az auditrekord törlési határideje.
+Importkép — Az eredeti telefonos fájl megmarad. A Kuktám helyi másolatát megerősített kilépés/lezárás takarítja; háttérbe kerülés nem kilépés. Szerveren kész piszkozat vagy végleges hiba után takarítás indul. Félbemaradt feltöltés 15 perc után esedékes.
+AI-piszkozat — Elkészülésétől legfeljebb 10 percig visszanyitható; megnyitása nem hosszabbít. Mentés utáni lezárás, megerősített eldobás vagy lejárat megszünteti az elérést. Sikertelen mentésnél az eredeti határig megmarad. A külön elmentett recept a recepttár része.
+Függő, már ellenőrzött és jóváírt Play-vásárlás nyers tokenje törölt fióknál — A törlés megkezdésétől legfeljebb 72 órán át használható a vásárlás lezárásához. Hiteles siker vagy lejárati takarítás törli. Más feloldatlan vásárlási értesítés vagy pénzügyi ügy nem kap automatikusan azonos időt.
+Hibás kuponpróbák — Két külön hiba gördülő 24 órában korlátozást okoz. A lejárt korlátot az esedékes takarító törli; régebbi szabály rekordjai nem rendeződtek ettől automatikusan.
+Általános működési napló — 30 nap. A Google kötelező auditnaplótára külön 400 napos.
+Általános support — Az ügy lezárása után 90 napig a szükséges levelezés és mellékletek.
+Fióktörlési levelezés és minimális teljesítési igazolás — A levelezés teljesítés után 30 napig, a minimális ügyazonosító-, ellenőrzési és teljesítési nyom 1 évig. Ez utóbbi saját igazolási cél, nem általános törvényi kötelezettség és nem a teljes technikai törlési rekord határideje.
+Fogyasztói panasz — Az írásbeli panasz vagy szóbeli jegyzőkönyv és az érdemi válasz másolata három évig megőrzendő. Nem az általános support 90 napos ideje vonatkozik rá.
+Konkrét biztonsági incidens bizonyítéka — A vizsgálathoz szükséges, elkülönített bizonyíték az incidens lezárásától 90 napig. Konkrét jogvita vagy jogi kötelezettség külön indokolt megőrzést tehet szükségessé.
 
-  <div class="box">
-    Profil / Beállítások → Fiók törlése
-  </div>
+A kézi ügykezelés a beérkező kérelmek folyamatos kezelésével és heti esedékesség-ellenőrzéssel működik. A megőrzési idő letelte utáni törlés a leveleket, szükséges munkamásolatokat és az érintett lomtárpéldányokat is érinti. A heti ellenőrzés nem hosszabbítja meg a válaszadási határidőt. Ez nem állítás korábbi ügyek visszamenőleges rendezéséről.
 
-  <p>
-    A fiók törlésével a felhasználóhoz kapcsolódó alkalmazásadatok,
-    ideértve a recepteket, bevásárlólistákat és a Firebase Authentication fiókot,
-    törlésre kerülnek.
-  </p>
+Megmaradó technikai és elszámolási adatok. A minimális azonosító és állapot addig indokolt, amíg az adott művelet ismétlése, vásárlás visszaállítása, felhasznált kupon újrabeváltása vagy régi fiókgeneráció eseménye még elfogadható lehet. Az ehhez szükséges védelem megszűnése és minden függő elszámolás lezárása után a további tárolásnak nincs ilyen célja. Ez nem indokolja a teljes recept-, kép- vagy listatartalom megőrzését.
 
-  <p>
-    A fiók az alkalmazás használata nélkül is töröltethető az alábbi oldalon
-    ismertetett módon:
-  </p>
+Megmaradó nyom — Konkrét cél és a további megőrzés megszűnésének feltétele
+Fióktörlési állapot és fiókgeneráció — Megszakadt törlés folytatása és régi kérések kizárása. A részletes folytatási adat szükségessége megszűnik, ha a törlés minden ága rendezett és a minimális generációs védelem külön biztosított.
+AI-foglalás, művelet és képtárolási jelzés — Egyetlen levonás/felszabadítás, késői eredmény és feltöltés kezelése. A részlet megőrzésének feltétele a még fennálló elszámolási vagy későiesemény-függőség; a képtárolási jelzés nem receptarchívum.
+Vásárlási és kreditbizonylat — Dupla jóváírás, visszaállítás, csomagonkénti visszavonás és pénzügyi egyeztetés. Részletes allokáció a függő import/refund rendezéséig szükséges; a felhasználtnak/visszavontnak jelölt vásárlás minimuma addig, amíg ugyanaz a vásárlás újra ellenőrizhető.
+Kuponbizonylat és kampányhely — A már egyszer átadott ajándék ismételt megszerzésének megakadályozása. A felhasznált jelzés addig szükséges, amíg az adott kód vagy kampány beváltási/visszaigazolási útja működik; a többletrészlet nem őrizhető pusztán e célra hivatkozva.
+Family-állapotmásolat és audit — A közös lista rendezése, tagleválasztás és tartalomátadás ellenőrzése. A lista tartalmának szükségessége megszűnik, ha minden rá támaszkodó rendezés lezárt és ezt tartalommentes lezárási bizonyíték helyettesíti.
+Privát kuponátadási fájl és technikai operátori bizonylat — Ajándék átadása vagy megszakadt köteg/törlés folytatása. Rendezett átadás, beváltás/lejárat, illetve befejezett folytatás után csak külön igazolási cél indokolhat további adatot.
 
-  <div class="box">
-    <a href="https://bronxii.github.io/kuktam-account-deletion/">
-      Fiók és adatok törlése
-    </a>
-  </div>
+A jelenlegi rendszer e maradványok mindegyikéhez még nem végez automatikus végső törlést. Közvetlen fiókazonosítók, részletes elszámolási adatok, Family-listatartalmú állapotmásolatok és korábbi privát átadási fájlok is megmaradhatnak. A fent megadott feltételek nem jelentenek már végrehajtott rendezést vagy teljes körű automatikus határidőt. A szükségtelen maradványok rendezését az egyedi törlési kérelmeknél is külön ellenőrizni kell; az érintetti jogok ettől nem szűnnek meg.
 
-  <h2>8. Kapcsolat</h2>
+A lezárt képtárolási munkamenet külön szabálya befejezett fióktörlés és sikeres képtakarítás mellett eltávolítja a közvetlen fiókazonosítót és a képlenyomatlistát; a késői fájlok kezeléséhez szükséges objektumjelzések megmaradnak. Ez nem valamennyi importadat törlése, és nem bizonyítja korábbi rekordok átalakítását.
 
-  <p>
-    Adatvédelmi kérdés vagy törlési kérelem esetén az alábbi e-mail-címen lehet kapcsolatba lépni:
-  </p>
+A háttértakarítás ütemezése és hibái miatt a fizikai törlés késhet; a lejárt piszkozat ettől még nem adható vissza. A Google és az Anthropic saját törlési folyamata, jogi/biztonsági kivétele és háttérmásolata külön kezelendő. A Google Cloud adatfeldolgozási feltételei és a Firebase Auth tájékoztatása bizonyos törlési folyamatoknál legfeljebb 180 napot is ismertetnek; ez nem a Kuktám minden adatára alkalmazott plusz megőrzési idő.
 
-  <div class="box">
-    <strong>kuktam.support@gmail.com</strong>
-  </div>
+Nincs bekapcsolt natív Firestore-mentés, az üzemeltető külön recept-/adatbázisexportot nem őriz. A készülék gyorsítótára, mentése, exportja és mások receptmásolata ettől még létezhet. A kijelentkezés nem valamennyi helyi adat fizikai törlése.
 
-  <h2>9. A tájékoztató módosítása</h2>
+Az Android app Firebase App Check/Play Integrity hitelességellenőrzést kezdeményezhet; a bejelentkezésnél, receptadatbázisnál és a vizsgált szerverfunkcióknál ez nem kötelező hozzáférési feltétel. App-, aláírás-, licenc- és eszközadatok kezelése ettől még történhet. Nincs külön Firebase Analytics- vagy Crashlytics-integráció. A képfeldolgozó nem naplózza a képet, teljes receptválaszt vagy API-kulcsot. Technikai naplóban időpont, kérésazonosító, hálózati metaadat és hibakód lehet. Automatikus hozzáférési vagy kuponkorlátozás vitatásához az ügyfélszolgálathoz fordulhatsz.
 
-  <p>
-    Jelen adatvédelmi tájékoztató az alkalmazás működésének változása,
-    jogszabályi módosítás vagy szolgáltatói követelmény esetén frissíthető.
-  </p>
+7. Fiók és adatok törlése
 
-  <footer>
-    Kuktám – személyes digitális receptkönyv
-  </footer>
+Az appban: Beállítások → Fiók törlése. Az újbóli hitelesítést és megerősítést követő folyamat a saját törölhető tartalmakat, a Family-, import- és elszámolási függőségeket, majd a bejelentkezési fiókot rendezi. Az indítás elfogadása nem a teljesítés igazolása.
 
-</body>
-</html>
+App nélkül a supportcímre írhatsz; részletes útmutató: Fiók és adatok törlése (https://bronxii.github.io/kuktam-account-deletion/). A rögzített fiókcímre külön megerősítő levelet küldhetünk. A kifejezett válasz a postafiók-hozzáférés ellenőrzését segíti; vitatott esetben további arányos vizsgálat kell. Pusztán egy cím ismerete vagy feladómező nem bizonyít tulajdont. Postafiók-hozzáférés hiányában nincs automatikus törlés, de az alternatív ellenőrzés lehetőségét megvizsgáljuk. Jelszót, bejelentkezési tokent vagy rutinszerű okmánymásolatot nem kérünk.
+
+A törölt fiókban a megmaradt kredit nem használható fel. A törlés önmagában nem indít pénzvisszatérítést vagy másik fiókra átvitelt, és nem előfeltétele kötelező pénzügyi egyeztetés. A jogszabályi és Play-feltételek szerinti fogyasztói jogok fennmaradnak. A technikai vásárlási nyom nem elkölthető egyenleg. A törlés nem szünteti meg a Google-fiókot vagy a Play saját nyilvántartását.
+
+8. Kapcsolat és jogaid
+
+A supportcímen hozzáférést, másolatot, helyesbítést, törlést, korlátozást kérhetsz; jogos érdeken alapuló kezelés ellen tiltakozhatsz. Az adathordozhatóság a feltételeinek megfelelő adatokra vonatkozik; a receptexport nem helyettesít minden érintetti jogot. Tényleges hozzájárulás esetén az visszavonható, a korábbi jogszerű kezelés érintése nélkül.
+
+A kérelmeket indokolatlan késedelem nélkül, főszabályként egy hónapon belül kezeljük és tájékoztatást adunk. Indokolt hosszabbításról az első hónapon belül értesítünk; az legfeljebb további két hónap lehet. A kérelmek főszabályként díjmentesek.
+
+Panaszt tehetsz az adatvédelmi felügyeleti hatóságnál, és bírósághoz fordulhatsz. Magyarországon: NAIH, 1055 Budapest, Falk Miksa utca 9–11.; postacím: 1363 Budapest, Pf. 9.; telefon: +36 1 391 1400. A hivatalos benyújtási módokat a NAIH kapcsolati oldala (https://www.naih.hu/ugyfelszolgalat-kapcsolat) tartalmazza. Ehhez nem kötelező előbb velünk egyeztetned.
+
+9. A tájékoztató módosítása
+
+A tájékoztató a működés, jogszabályok vagy szolgáltatói feltételek változásakor frissülhet. Az adatkezelést érdemben érintő változásról megfelelő tájékoztatást adunk. Egy új szöveg önmagában nem teszi jogszerűvé a korábbi adatkezelést, és nem helyettesíti az esetleg szükséges külön hozzájárulást.
+
+ÁSZF-elfogadás és bizonylat
+
+Az ÁSZF-elfogadás nyilvántartása a fiókazonosítót, fiókgenerációt, az elfogadott verziót és szöveglenyomatot, a szerveres elfogadási időt és a bizonylatazonosítót tartalmazza. Célja az elfogadott feltételek igazolása és az ismételt elfogadás elkerülése. Nem gyűjtünk ehhez IP-címet vagy eszközujjlenyomatot; a pipa nem adatkezelési vagy marketinghozzájárulás.
+
+A nyilvántartást a Google/Firebase háttér tárolja. Saját bizonylatát a felhasználó, indokolt ügyben az üzemeltető érheti el. A szerződés fennállása alatti szükséges nyilvántartás jogalapja a szerződés teljesítése; megszűnés után az elfogadott feltételek igazolásához és jogi igények védelméhez fűződő jogos érdek.
+
+Aktív szerződés alatt az alkalmazott verziók bizonylatai megmaradnak. Megszűnés után legfeljebb öt évig közvetlen fiókazonosító nélküli minimális nyom marad: bizonylatazonosító, generáció, verzió, szöveglenyomat, az elfogadás és megszűnés ideje, valamint a takarítás határideje. Ez adatkezelői döntés, nem automatikus törvényi vagy számviteli kötelezettség. A kapcsolható nyom nem anonim. A megszűnés ideje a koordinált fióktörlés befogadásakor rögzül; újrapróbálás vagy háttérhiba nem indítja újra az öt évet.
+
+Konkrét nyitott jogi igénynél csak az érintett bizonylat őrizhető tovább, dokumentált indokkal, korlátozott hozzáféréssel és legfeljebb 90 naponta esedékes felülvizsgálattal. A kivétel megszűnése után az eredeti törlési határ érvényes; ha már eltelt, a következő sikeres takarítás törli a bizonylatot. Más vásárlási, kredit-, kupon- vagy technikai nyomra ez nem általános szabály. A fizikai törlés háttérhiba miatt késhet; ez nem alapoz meg új megőrzési időt.
+
+Az elfogadott szöveg és bizonylat megnyitható és opcionálisan menthető. A fájlmentés nem feltétele a továbbhaladásnak. Az elfogadás csak a külön felhasználói művelet sikeres szerveres rögzítésével történik; a dokumentum megnyitása nem elfogadás.
+</main><p><a href="mailto:kuktam.support@gmail.com">Kapcsolat: kuktam.support@gmail.com</a></p></body></html>
